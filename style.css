@@ -1,0 +1,352 @@
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+
+ul {  
+    padding: 0;
+    font-weight: 400px;
+    text-transform: uppercase;
+    font: 20px;
+    letter-spacing: 2px;
+    margin-right: 7px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px; 
+}
+ul li {
+    width: 80px; 
+}
+
+.menu { 
+    text-align: center;
+}
+
+.logo { width:21%;
+    vertical-align: middle;
+    background-position: center;
+}
+
+.logo img { width: 96.81px;
+    height: 79.38;
+    padding: 15px;
+}
+
+
+.section01 {
+    height: 78vh;
+    background: url("header-bg.png") no-repeat center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;  
+}
+.section01 h1 { font-weight: 400; 
+    font-family: "Playfair Display", serif;
+}
+.content {
+    color: white;
+    text-align: center;
+}
+
+.content h1 {
+    font-size: 60px;
+    letter-spacing: 8px;
+}
+div li {
+    display: inline-block;
+}
+
+li:hover { color: #ad9966
+}
+
+
+.book {width: 92px;
+    height: 180px;
+    background-image: url(book-table-bg-removebg-preview.png);
+    right: 0px;
+    position: fixed;
+    top: 50%;
+    line-height: 180px;
+    color: white
+}
+
+
+.viewmenu {width: 92px;
+    height: 180px;
+    background-image: url(view-menu-bg.png);
+    left: 0px;
+    position: fixed;
+    top: 50%;
+    line-height: 180px;
+    color: black;
+    
+}
+
+.book  p {
+    transform: rotate(270deg);
+}
+.viewmenu  p {
+    transform: rotate(90deg);
+}
+
+.book p:hover { transform: rotate(360deg);
+    transition: 0.5s;
+
+}
+
+.viewmenu p:hover { transform: rotate(0deg);
+    transition: 0.5s;
+
+}
+
+.div-principal {
+    display: flex;
+    width: 65%;           
+    height: 100%;
+    margin: 0px auto;   
+}
+
+
+.esquerda {
+    width: 475px;
+    height: 516px;
+    margin-top: 400px;
+    margin-right: 50px;
+    
+}
+.esquerda h1 {letter-spacing: 7.2px;
+font-size: 48px;
+font-family: "Playfair Display", serif;
+font-weight: 400;
+margin-bottom: 40px;}
+
+.esquerda p {color: grey;
+margin-bottom: 50px;}
+
+ .esquerda a { background-color: rgb(173, 153, 102);
+border: solid 1px;
+border-color: rgb(173, 153, 102);
+color: white;
+height: 3px;
+margin-left: 10px;
+padding-bottom: 10px;
+padding-left: 30px;
+padding-right: 30px;
+padding-top: 10px;
+text-decoration: none;
+}
+
+.esquerda a:hover { background-color: white;
+    color: rgb(173, 153, 102);
+    transition: 0.7s;
+}
+
+
+.direita {
+    width: 637px;
+    height: 1100px;
+    padding: 0px;
+    background-color: rgb(250, 245, 240);
+    text-align: center;
+}
+.direita h3 { font-size: 21px;
+    
+    width: 180px;
+    margin-left: 220px;
+    margin-top: 80px;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.hamPotato {
+    margin-top: 60px;
+}
+.french {
+    margin-top: 20px;
+    color: grey;
+    font-size: 15px;
+}
+.hr2 { width: 120px;
+    margin-left: 30px;
+    margin-top: 5px;
+}
+.hr{
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+.sec3 { margin-top: 40px;
+    
+}
+.divMain { display: flex;
+    width: 100%;
+    height: 450px;
+    align-items: center;
+}
+.setaE{ 
+    width:  52px;
+    height: 30px;
+    margin-left: 400px;
+
+}
+
+.setaD{
+     width:  52px;
+    height: 30x;
+
+}
+.mainCourse{
+    width:  1000px;
+    height: 450px;
+    position: relative;
+    
+}
+.mainCourse img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+
+.sec5 {
+   
+    padding: 100px 0;
+}
+
+.container-form {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    gap: 80px;
+}
+
+
+.form-box {
+    background-color: #eae4dd;
+    padding: 40px;
+    width: 50%;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-box textarea {
+    height: 150px;
+    resize: none;
+}
+
+.linha {
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    border: solid 1px black;
+    letter-spacing: 2px;
+}
+
+button:hover {
+    background-color: white;
+    transition: 0.7s;
+}
+
+
+.text-box {
+    width: 50%;
+    padding-top: 50px;
+}
+
+.text-box h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    letter-spacing: 8px;
+    font-weight: 400;
+}
+
+.text-box p {
+    margin-top: 30px;
+    color: gray;
+    line-height: 1.6;
+}
+.sec4{
+    display: block;
+}
+
+.container-sec4{    
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 300px;
+    margin-left: 0px;
+}
+.sec4-div-esq{
+    margin-top: 50px;
+    padding-bottom: 30px;
+}
+
+.sec4-tamanho-quadrado{
+    position: relative;
+    width: 100%;
+    min-height: 1px;
+    padding-right: 15px;
+    padding-left: 15px;
+    flex: 0 0 41.666667%;
+    max-width: 41.666667%;
+}
+
+.sec4-align-items{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+    align-items: center;
+    
+}
+.sec4-div-esq p{
+    margin-bottom: 50px;
+    line-height: 30px; 
+}
+
+.sec4-div-esq h1{
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform:uppercase;
+    font-family: "Playfair Display", serif;
+    color: #000;
+    line-height: 1.2em;
+    font-weight: normal;
+}
+.sec4-div-dir{width: 500px;
+    height: 500px;
+    padding: 0px;
+    background-color: rgb(162, 82, 1);
+    text-align: center;
+    background-image: url(chefs-quotes.jpg);
+}
